@@ -1,4 +1,14 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Next.js Landing Page
+
+A component-based Next.js frontend with separate page composition, content constants, and styling.
+
+Trace the home page into its components to see where to edit content and presentation.
+
+## Start here
+
+- [app/page.tsx](app/page.tsx)
+- [constants/index.ts](constants/index.ts)
+- [app/globals.css](app/globals.css)
 
 ## Getting Started
 
