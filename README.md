@@ -1,29 +1,46 @@
-# Beauty care landing page with Next.js and Tailwind CSS
+# Next.js Landing Page
 
-A German-language foot care and nail design landing-page prototype built with React, TypeScript and the Next.js App Router. The source shows how a single route composes a hero section, guides, features and shared navigation.
+A component-based Next.js frontend with separate page composition, content constants, and styling.
 
-## Explore the implementation
+Trace the home page into its components to see where to edit content and presentation.
 
-- [Home route](app/page.tsx) — composition and section order.
-- [Shared layout](app/layout.tsx) — page metadata, navigation and footer.
-- [Hero component](components/Hero.tsx) — typography, imagery and German introductory copy.
-- [Package manifest](package.json) — framework versions and development commands.
+## Start here
 
-## Local development
+- [app/page.tsx](app/page.tsx)
+- [constants/index.ts](constants/index.ts)
+- [app/globals.css](app/globals.css)
 
-```sh
-npm ci
+## Getting Started
+
+First, run the development server:
+
+```bash
 npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-Open [localhost:3000](http://localhost:3000). Run `npm run build` to check a production build on your machine. The repository is a frontend study. Appointment handling, payments and a live business service are outside its scope.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-[Engineering portfolio](https://github.com/Unpapamericano/engineering-portfolio)
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-## Verify what a crawler and a reader receive
+This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
 
-After building, run `node --test scripts/check-page.mjs`. The checks inspect the generated homepage HTML for its German language declaration, main landmark, primary heading, document title, description and Open Graph title. These checks cover information available before JavaScript hydration.
+## Learn More
 
-The same technique works for an analytics dashboard's public methodology page. Explain the metric and its source in rendered text so readers can evaluate a chart independently of its interactive controls. Search indexing and traffic require separate observation after deployment. [Next.js metadata](https://nextjs.org/docs/app/getting-started/metadata-and-og-images) · [Google Search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+To learn more about Next.js, take a look at the following resources:
 
-For a deployment, set SITE_URL to the public homepage URL before building. The build uses it for canonical and social references. A local build uses localhost and omits the canonical link.
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
